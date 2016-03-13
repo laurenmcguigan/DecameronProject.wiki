@@ -13,6 +13,6 @@ Attributes:
 - `@type` values  
     type="spoken"  
 - `@who` values  
-    who="mainChar"  
-    who="minorChar"  
+    who="mainChar" _for showing a main character is speaking_  
+    who="minorChar" _for showing a minor character is speaking_  
 

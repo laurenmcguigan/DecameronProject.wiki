@@ -1,7 +1,7 @@
 The rules governing our markup:
 
 # Rule 1.  
-**For coding people and places**:   
+**For coding people and places**   
 Use the `<persName>` element when tagging people.   
 Use the `<placeName>` element when tagging places.  
 

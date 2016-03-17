@@ -9,12 +9,6 @@ Use the `<placeName>` element when tagging places.
 **For coding speech**  
 Use the `<q>` element to represent when a character is speaking.  
   
-Attributes:  
-- `@type` values  
-    type="spoken"  
-- `@who` values  
-    who="mainChar" _for showing a main character is speaking_  
-    who="minorChar" _for showing a minor character is speaking_  
 
 
 # Schematron

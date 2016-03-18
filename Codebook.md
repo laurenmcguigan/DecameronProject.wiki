@@ -13,7 +13,6 @@ Use the `<q>` element to represent when a character is speaking.
 
 # Schematron
 - page breaks `<pb>` must be in numerical order
-- All `<p>` elements must be in numerical order
-- every div element must contain an @type attribute with a variable of "day" <em>OR</em> "story"
-- Every reading (@id) after the hashtag for persName must match an xml:id defined in the list of person elements in this file!
-- Every reading (@id) after the hashtag for placeName must match an xml:id defined in the list of place elements in this file!
+- every div element must contain an @type attribute
+- Every reading (@ref) after the hashtag (Do we want to include hashtags?) for persName must match an xml:id defined in the list of person elements in this file!
+- Every reading (@ref) after the hashtag for placeName must match an xml:id defined in the list of place elements in this file!
